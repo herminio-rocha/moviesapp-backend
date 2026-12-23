@@ -29,4 +29,4 @@ import { Neo4jModule } from './neo4j/module/neo4j.module';
   controllers: [],
   providers: [],
 })
-export class AppModule { }
+export class AppModule {}

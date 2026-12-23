@@ -249,3 +249,13 @@ NEO4J_SECURE=true
 <h2></h2>
 <br>
 
+
+## Desenvolvimento e validação
+
+Instale as dependências com `npm ci`. Para executar a API, configure as variáveis do Neo4j descritas acima e use `npm run start:dev`.
+
+- `npm run build` compila o projeto.
+- `npm test -- --runInBand` executa os testes unitários com mocks, sem banco externo.
+- `npm run lint` verifica e corrige o código automaticamente.
+- `npx eslint "src/**/*.ts"` verifica o código sem alterações.
+- `npm audit` consulta os avisos de segurança das dependências.
